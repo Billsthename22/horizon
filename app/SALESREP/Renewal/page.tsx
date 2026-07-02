@@ -20,10 +20,10 @@ export default function HorizonGrowthWorkspace() {
   return (
     <div className="flex h-screen w-full font-sans antialiased text-slate-800">
       
-      {/* Container simulating the user interface frame */}
+  
       <div className="w-full h-full flex overflow-hidden">
         
-        {/* --- GLOBAL REUSABLE SIDEBAR NAVIGATION --- */}
+ 
         <Sidebar 
           activeItem={currentTab === 'contracts' ? 'Contracts' : 'Renewals & Growth'} 
           onNavigate={(label) => {
@@ -32,10 +32,10 @@ export default function HorizonGrowthWorkspace() {
           }} 
         />
 
-        {/* --- MAIN DISPLAY CANVAS --- */}
+     
         <div className="flex-1 flex flex-col min-w-0 bg-slate-50">
           
-          {/* TOP BAR ACTION HEADER */}
+  
           <header className="h-12 bg-white border-b border-slate-200 px-6 flex items-center justify-between shrink-0">
             <div className="relative w-72">
               <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400" size={13} />

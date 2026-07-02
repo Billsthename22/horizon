@@ -17,7 +17,7 @@ import {
 export default function ProjectsDashboard() {
   const [activeNav, setActiveNav] = useState('Projects');
 
-  // Portfolio tracking dataset corresponding to the visual design
+
   const portfolioProjects = [
     { name: 'Phase 2 Implementation', customer: 'Acme Corp', status: 'On Track', statusColor: 'bg-blue-50 border-blue-100 text-blue-600', progress: 75, progressColor: 'bg-blue-500' },
     { name: 'Data Migration & Auth', customer: 'Globex Inc', status: 'At Risk', statusColor: 'bg-amber-50 border-amber-100 text-amber-600', progress: 40, progressColor: 'bg-amber-500' },

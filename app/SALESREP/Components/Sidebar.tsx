@@ -65,10 +65,10 @@ export default function Sidebar() {
       
       {/* Footer Links remain as Links too */}
       <div className="space-y-1 border-t border-[#f1f5f9] pt-4">
-        <Link href="/Notifications" className="w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-xs font-bold text-[#64748b] hover:bg-[#f8fafc] text-left">
+        <Link href="/SALESREP/Notifications" className="w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-xs font-bold text-[#64748b] hover:bg-[#f8fafc] text-left">
           <Bell size={16} className="text-[#94a3b8]" /> <span>Notifications</span>
         </Link>
-        <Link href="/Profile" className="w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-xs font-bold text-[#64748b] hover:bg-[#f8fafc] text-left">
+        <Link href="/SALESREP/Profile" className="w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-xs font-bold text-[#64748b] hover:bg-[#f8fafc] text-left">
           <User size={16} className="text-[#94a3b8]" /> <span>Profile</span>
         </Link>
       </div>
